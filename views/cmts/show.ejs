@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Show Comment</title>
+</head>
+<body>
+    <h1>Show Comment</h1>
+    <p><strong>Username:</strong> <%= comment.username %></p>
+    <p><strong>Comment:</strong> <%= comment.comment %></p>
+    <p><strong>ID:</strong> <%= comment.id %></p>
+    <a href="/comments">Back to Comments</a>
+    <br>
+    <a href="/comments/<%= comment.id %>/edit">Edit Comment</a>
+    <form action="/comments/<%= comment.id %>?_method=DELETE" method="POST" style="display:inline;">
+        <button type="submit">Delete Comment</button>
+    </form>
+
+</body>
+</html>
